@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+  <title>Batch Bay · Race to Demo Day</title>
+  <meta name="description" content="Grow a startup in a miniature San Francisco. Trade cash, code, talent, compute and hype with up to three friends in this free 3D board game.">
+  <meta name="theme-color" content="#78d4e2">
+  <link rel="icon" type="image/svg+xml" href="./bay.svg">
+  <script type="module" crossorigin src="./assets/index-W2U1DPuO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C3nVsiZ1.css">
+</head>
+<body>
+  <main id="world" aria-label="Batch Bay game board">
+    <canvas aria-hidden="true"></canvas>
+    <div id="labels" role="group" aria-label="Districts"></div>
+  </main>
+  <header>
+    <div class="wordmark"><img src="./bay.svg" alt="">Batch Bay</div>
+    <button id="week" data-do="timeline"></button>
+    <nav id="nav" aria-label="Game controls"></nav>
+  </header>
+  <aside class="panel" id="scores" aria-label="Founders"></aside>
+  <div id="events" aria-live="polite"></div>
+  <div id="camera" class="panel" aria-label="Board controls"></div>
+  <section id="turn" aria-label="Turn controls"></section>
+  <section id="drawer"></section>
+  <div id="alerts" role="status" aria-live="polite"></div>
+  <dialog id="dialog" class="panel"></dialog>
+  <div id="loader"><img src="./bay.svg" alt="">Batch Bay</div>
+</body>
+</html>
